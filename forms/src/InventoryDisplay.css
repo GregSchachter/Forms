@@ -1,0 +1,10 @@
+#inventory {
+    margin: 70px 10px;
+}
+
+.items {
+    border: white 2px solid;
+    padding: 10px;
+    margin: 15px 0;
+    position: relative;
+}

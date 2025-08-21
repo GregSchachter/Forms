@@ -1,0 +1,10 @@
+.items h3{
+    margin-top: 0;
+    margin-left: 3px;
+
+}
+
+.items p {
+    margin: 3px;
+    font-size: .8rem;
+}
